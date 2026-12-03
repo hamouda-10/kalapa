@@ -1,0 +1,6 @@
+{
+  "name": "كالابا — مربى جوز الهند الحرفي | KALAPA",
+  "description": "تجربة تفاعلية ثلاثية الأبعاد ومتجر إلكتروني لمربى جوز الهند الكايا الحرفي بأسعار الجنيه المصري وخيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
